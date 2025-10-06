@@ -10,8 +10,8 @@
 ---
 
 ## ⚠️ IMPORTANT
-**CreepyEYE Genesis** — це OSINT (Open Source Intelligence) інструмент, який дозволяє шукати інформацію за username, email, IP, номером телефону тощо через різні сервіси.  
-🧠 *Використовуй лише для етичних цілей!*
+**CreepyEYE Genesis** is an OSINT (Open Source Intelligence) tool that allows you to search for information by username, email, IP address, phone number, and more across various services.
+🧠 *Use it for ethical purposes only!*
 
 ---
 
