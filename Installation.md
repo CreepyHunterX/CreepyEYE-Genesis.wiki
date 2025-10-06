@@ -26,7 +26,6 @@ pip install -r requirements.txt
 ```
 
 Step 6 — Run the Program
-bash
 ```
 python ce_genesis.py
 ```
